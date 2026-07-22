@@ -1,0 +1,6 @@
+curl -X GET "https://app.splunk.me/v1/public/user?id=DISCORD_USER_ID"
+{ "success": true, "userId": 1.48173396622993e+18, "nickname": "BroListen!", "stats": { "hits": 3, "visits": 2195, "clicks": 47471 } }
+curl -X GET "https://app.splunk.me/v1/public/top-daily"
+{ "data": [ { "avatar": "https://cdn.pfps.gg/pfps/9332-default-discord-pfp.png", "name": "burhq.jam644", "count": "95" }, { "avatar": "https://cdn.pfps.gg/pfps/9332-default-discord-pfp.png", "name": "Negronymous", "count": "48" }, { "avatar": "https://cdn.discordapp.com/avatars/1482326860053614594/79ee349b6511e2000af8a32fb8a6974e.png", "name": "flyyntytyd", "count": "30" } ] }
+curl -X GET "https://app.splunk.me/v1/public/domains"
+{ "lists": [ { "domain": "www.roblox.et", "type": "tiktok", "stars": 5 }, { "domain": "www.r.oblox.com.et", "type": "tiktok", "stars": 5 }, { "domain": "www.robiox.com.gr", "type": "tiktok", "stars": 5 }, { "domain": "www.robiox.com.ua", "type": "global", "stars": 5 }, { "domain": "www.robiox.com.ps", "type": "global", "stars": 5 } ] }
